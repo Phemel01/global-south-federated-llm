@@ -1,0 +1,475 @@
+{
+  "mode": "fedavg",
+  "seed": 2,
+  "participants": [
+    "Swahili",
+    "Hausa",
+    "Yoruba"
+  ],
+  "num_participants": 3,
+  "evaluated_nodes": [
+    "Swahili",
+    "Hausa",
+    "Yoruba",
+    "Igbo",
+    "XiTsonga"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.6,
+          "macro_f1": 0.25,
+          "val_loss": 0.9299382222326178
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.34,
+          "macro_f1": 0.17,
+          "val_loss": 1.1513094556959051
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.3333333333333333,
+          "macro_f1": 0.16666666666666666,
+          "val_loss": 1.2064617056595652
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.4,
+          "macro_f1": 0.19047619047619047,
+          "val_loss": 1.1562391048983525
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.15333333333333332,
+          "macro_f1": 0.0886319845857418,
+          "val_loss": 1.4180259704589844
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.9477063370129418,
+        "Hausa": 1.0626382506082928,
+        "Yoruba": 1.038535512983799
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.36533333333333334,
+        "worst_acc_all_nodes": 0.15333333333333332,
+        "fairness_gap_all_nodes": 0.44666666666666666,
+        "mean_acc_seen_nodes": 0.4244444444444444,
+        "mean_acc_heldout_nodes": 0.27666666666666667
+      }
+    },
+    {
+      "round": 2,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.5866666666666667,
+          "macro_f1": 0.2930263332010057,
+          "val_loss": 0.9497984051704407
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.4666666666666667,
+          "macro_f1": 0.36509324009324007,
+          "val_loss": 1.0536856619935286
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.34,
+          "macro_f1": 0.1771660233534824,
+          "val_loss": 1.1470417537187274
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.4066666666666667,
+          "macro_f1": 0.20588031343180083,
+          "val_loss": 1.1091963711537813
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.16,
+          "macro_f1": 0.09840654608096468,
+          "val_loss": 1.3143755636717145
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.949317629375155,
+        "Hausa": 0.9830931642698864,
+        "Yoruba": 1.0304152742028236
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.392,
+        "worst_acc_all_nodes": 0.16,
+        "fairness_gap_all_nodes": 0.42666666666666664,
+        "mean_acc_seen_nodes": 0.46444444444444444,
+        "mean_acc_heldout_nodes": 0.2833333333333333
+      }
+    },
+    {
+      "round": 3,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.5933333333333334,
+          "macro_f1": 0.3216447352299738,
+          "val_loss": 0.9428543134739524
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.48,
+          "macro_f1": 0.3791956317250556,
+          "val_loss": 0.986574511778982
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.36666666666666664,
+          "macro_f1": 0.2281453276217674,
+          "val_loss": 1.1441138574951573
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.43333333333333335,
+          "macro_f1": 0.26178861788617885,
+          "val_loss": 1.1151350548392849
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.10881370091896408,
+          "val_loss": 1.3418524014322382
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.9156027019970001,
+        "Hausa": 0.904270808375071,
+        "Yoruba": 1.0349541679024696
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.40800000000000003,
+        "worst_acc_all_nodes": 0.16666666666666666,
+        "fairness_gap_all_nodes": 0.42666666666666675,
+        "mean_acc_seen_nodes": 0.48,
+        "mean_acc_heldout_nodes": 0.3
+      }
+    },
+    {
+      "round": 4,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.6066666666666667,
+          "macro_f1": 0.2658608399194173,
+          "val_loss": 0.9167443670724568
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.5,
+          "macro_f1": 0.4071444727596243,
+          "val_loss": 1.012923814748463
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.36666666666666664,
+          "macro_f1": 0.21660227139679192,
+          "val_loss": 1.1732582449913025
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.41333333333333333,
+          "macro_f1": 0.22160550930208656,
+          "val_loss": 1.1688641497963352
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.15333333333333332,
+          "macro_f1": 0.08914728682170542,
+          "val_loss": 1.4391841888427734
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.9018577640018766,
+        "Hausa": 0.8845347440431989,
+        "Yoruba": 1.0389724411070347
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.40800000000000003,
+        "worst_acc_all_nodes": 0.15333333333333332,
+        "fairness_gap_all_nodes": 0.45333333333333337,
+        "mean_acc_seen_nodes": 0.4911111111111111,
+        "mean_acc_heldout_nodes": 0.2833333333333333
+      }
+    },
+    {
+      "round": 5,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.6133333333333333,
+          "macro_f1": 0.33187134502923976,
+          "val_loss": 0.8927780232931438
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.5,
+          "macro_f1": 0.39618658495062986,
+          "val_loss": 1.018398592346593
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.36,
+          "macro_f1": 0.2140469801817069,
+          "val_loss": 1.2449555648000616
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.43333333333333335,
+          "macro_f1": 0.2627450980392157,
+          "val_loss": 1.2396324967083179
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.15333333333333332,
+          "macro_f1": 0.08966861598440545,
+          "val_loss": 1.6006056697745072
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.8808013806267391,
+        "Hausa": 0.8822649173320286,
+        "Yoruba": 1.0298359654843807
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.4119999999999999,
+        "worst_acc_all_nodes": 0.15333333333333332,
+        "fairness_gap_all_nodes": 0.45999999999999996,
+        "mean_acc_seen_nodes": 0.49111111111111105,
+        "mean_acc_heldout_nodes": 0.29333333333333333
+      }
+    },
+    {
+      "round": 6,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.6133333333333333,
+          "macro_f1": 0.33928436911487764,
+          "val_loss": 0.8735942307271456
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.5066666666666667,
+          "macro_f1": 0.41155353939386874,
+          "val_loss": 1.0709907255674664
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.35333333333333333,
+          "macro_f1": 0.22709447415329767,
+          "val_loss": 1.2975609804454602
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.4266666666666667,
+          "macro_f1": 0.25911973984996295,
+          "val_loss": 1.320936773952685
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.14666666666666667,
+          "macro_f1": 0.08627450980392158,
+          "val_loss": 1.7483622588609393
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.8414579029121096,
+        "Hausa": 0.8368364142047034,
+        "Yoruba": 1.0761168226599693
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.4093333333333334,
+        "worst_acc_all_nodes": 0.14666666666666667,
+        "fairness_gap_all_nodes": 0.4666666666666666,
+        "mean_acc_seen_nodes": 0.4911111111111111,
+        "mean_acc_heldout_nodes": 0.2866666666666667
+      }
+    },
+    {
+      "round": 7,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.5733333333333334,
+          "macro_f1": 0.325716211661611,
+          "val_loss": 0.875061709629862
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.5133333333333333,
+          "macro_f1": 0.44408508158508164,
+          "val_loss": 1.0462212907640558
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.36,
+          "macro_f1": 0.2396035337211808,
+          "val_loss": 1.311178257590846
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.4266666666666667,
+          "macro_f1": 0.2767676767676768,
+          "val_loss": 1.3303135664839494
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.11486291486291485,
+          "val_loss": 1.7714164382533024
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.8284110814806015,
+        "Hausa": 0.7800068070018102,
+        "Yoruba": 1.0096939355134964
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.40800000000000003,
+        "worst_acc_all_nodes": 0.16666666666666666,
+        "fairness_gap_all_nodes": 0.40666666666666673,
+        "mean_acc_seen_nodes": 0.4822222222222223,
+        "mean_acc_heldout_nodes": 0.2966666666666667
+      }
+    },
+    {
+      "round": 8,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "seen_during_training": true,
+          "val_acc": 0.58,
+          "macro_f1": 0.3759289556874272,
+          "val_loss": 0.8918383905762121
+        },
+        {
+          "node": "Hausa",
+          "seen_during_training": true,
+          "val_acc": 0.5333333333333333,
+          "macro_f1": 0.4929326487466023,
+          "val_loss": 1.0039156957676536
+        },
+        {
+          "node": "Yoruba",
+          "seen_during_training": true,
+          "val_acc": 0.36,
+          "macro_f1": 0.2757262416248862,
+          "val_loss": 1.3116366267204285
+        },
+        {
+          "node": "Igbo",
+          "seen_during_training": false,
+          "val_acc": 0.44666666666666666,
+          "macro_f1": 0.31768470040721347,
+          "val_loss": 1.2961060969453109
+        },
+        {
+          "node": "XiTsonga",
+          "seen_during_training": false,
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.13492522083629735,
+          "val_loss": 1.7460456270920603
+        }
+      ],
+      "participant_train_losses": {
+        "Swahili": 0.7600157828558058,
+        "Hausa": 0.7284041070748889,
+        "Yoruba": 1.0534457564353943
+      },
+      "aggregation_weights": {
+        "Swahili": 0.4444444444444444,
+        "Hausa": 0.4444444444444444,
+        "Yoruba": 0.1111111111111111
+      },
+      "summary": {
+        "mean_acc_all_nodes": 0.4173333333333333,
+        "worst_acc_all_nodes": 0.16666666666666666,
+        "fairness_gap_all_nodes": 0.41333333333333333,
+        "mean_acc_seen_nodes": 0.49111111111111105,
+        "mean_acc_heldout_nodes": 0.30666666666666664
+      }
+    }
+  ]
+}

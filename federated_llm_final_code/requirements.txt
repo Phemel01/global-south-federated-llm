@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+transformers
+peft
+accelerate
+datasets==3.6.0
+scikit-learn
+pandas
+matplotlib

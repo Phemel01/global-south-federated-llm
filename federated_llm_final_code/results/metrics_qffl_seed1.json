@@ -1,0 +1,618 @@
+{
+  "mode": "qffl",
+  "args": {
+    "mode": "qffl",
+    "rounds": 8,
+    "local_epochs": 1,
+    "q": 2.0,
+    "batch_size": 8,
+    "n_train": 500,
+    "n_val": 150,
+    "seed": 1,
+    "allow_synthetic_fallback": false,
+    "fp16": false
+  },
+  "device": "cuda",
+  "nodes": [
+    {
+      "name": "Swahili",
+      "resource": "high",
+      "source": "HausaNLP/AfriSenti-Twitter/swa",
+      "train_size": 500,
+      "val_size": 150,
+      "is_synthetic": false
+    },
+    {
+      "name": "Hausa",
+      "resource": "high",
+      "source": "HausaNLP/AfriSenti-Twitter/hau",
+      "train_size": 500,
+      "val_size": 150,
+      "is_synthetic": false
+    },
+    {
+      "name": "Yoruba",
+      "resource": "medium",
+      "source": "HausaNLP/AfriSenti-Twitter/yor",
+      "train_size": 125,
+      "val_size": 150,
+      "is_synthetic": false
+    },
+    {
+      "name": "Igbo",
+      "resource": "medium",
+      "source": "HausaNLP/AfriSenti-Twitter/ibo",
+      "train_size": 125,
+      "val_size": 150,
+      "is_synthetic": false
+    },
+    {
+      "name": "XiTsonga",
+      "resource": "low",
+      "source": "HausaNLP/AfriSenti-Twitter/tso",
+      "train_size": 25,
+      "val_size": 150,
+      "is_synthetic": false
+    }
+  ],
+  "model": {
+    "total_params": 136067334,
+    "trainable_params": 740355,
+    "adapter_bytes_per_client": 2961420,
+    "full_model_bytes_per_client_fp32": 544269336
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.56,
+          "macro_f1": 0.29615329615329616,
+          "val_loss": 1.0021855925258838,
+          "train_loss": 0.9490288268952143,
+          "agg_weight": 0.34037540109886694,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.43333333333333335,
+          "macro_f1": 0.2742881072026801,
+          "val_loss": 1.0482428387591713,
+          "train_loss": 1.0327338032306186,
+          "agg_weight": 0.40306597852230897,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.42,
+          "macro_f1": 0.20793650793650795,
+          "val_loss": 1.0684885664990074,
+          "train_loss": 1.0490929558873177,
+          "agg_weight": 0.10398418875596088,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.47333333333333333,
+          "macro_f1": 0.21417797888386125,
+          "val_loss": 1.0493859742817127,
+          "train_loss": 1.1361545026302338,
+          "agg_weight": 0.12195908401653052,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.09523809523809523,
+          "val_loss": 1.2304889026441073,
+          "train_loss": 1.2728725373744965,
+          "agg_weight": 0.030615347606332742,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.34037540109886694,
+        0.40306597852230897,
+        0.10398418875596088,
+        0.12195908401653052,
+        0.030615347606332742
+      ],
+      "summary": {
+        "mean_acc": 0.4106666666666666,
+        "worst_acc": 0.16666666666666666,
+        "fairness_gap": 0.3933333333333334,
+        "mean_macro_f1": 0.21755879708288814,
+        "worst_macro_f1": 0.09523809523809523
+      }
+    },
+    {
+      "round": 2,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.5333333333333333,
+          "macro_f1": 0.29838556505223174,
+          "val_loss": 1.0207454781783254,
+          "train_loss": 0.9227431033338819,
+          "agg_weight": 0.34407006011996794,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.52,
+          "macro_f1": 0.3896612944133177,
+          "val_loss": 1.0042155541871722,
+          "train_loss": 0.9740964183731685,
+          "agg_weight": 0.3834327112800598,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.4066666666666667,
+          "macro_f1": 0.19457735247208932,
+          "val_loss": 1.1142478679355823,
+          "train_loss": 1.041217789053917,
+          "agg_weight": 0.10952378269154031,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.46,
+          "macro_f1": 0.2100456621004566,
+          "val_loss": 1.0763774106377049,
+          "train_loss": 1.1627778224647045,
+          "agg_weight": 0.1365899531357193,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.09523809523809523,
+          "val_loss": 1.2894353427385028,
+          "train_loss": 1.1427165269851685,
+          "agg_weight": 0.02638349277271271,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.34407006011996794,
+        0.3834327112800598,
+        0.10952378269154031,
+        0.1365899531357193,
+        0.02638349277271271
+      ],
+      "summary": {
+        "mean_acc": 0.4173333333333333,
+        "worst_acc": 0.16666666666666666,
+        "fairness_gap": 0.3666666666666667,
+        "mean_macro_f1": 0.23758159385523808,
+        "worst_macro_f1": 0.09523809523809523
+      }
+    },
+    {
+      "round": 3,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.49333333333333335,
+          "macro_f1": 0.31672165965032045,
+          "val_loss": 1.0349133077420687,
+          "train_loss": 0.9171868269405667,
+          "agg_weight": 0.35606090834931853,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.5666666666666667,
+          "macro_f1": 0.4327826771001531,
+          "val_loss": 0.9306667666686209,
+          "train_loss": 0.9267397764183226,
+          "agg_weight": 0.3635166317776453,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.4,
+          "macro_f1": 0.26282051282051283,
+          "val_loss": 1.0837570240623073,
+          "train_loss": 1.0464396178722382,
+          "agg_weight": 0.11587160804457793,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.46,
+          "macro_f1": 0.23199436222692038,
+          "val_loss": 1.061420817124216,
+          "train_loss": 1.1233102232217789,
+          "agg_weight": 0.13352054912804806,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.09578544061302681,
+          "val_loss": 1.267202847882321,
+          "train_loss": 1.2108871340751648,
+          "agg_weight": 0.031030302700410295,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.35606090834931853,
+        0.3635166317776453,
+        0.11587160804457793,
+        0.13352054912804806,
+        0.031030302700410295
+      ],
+      "summary": {
+        "mean_acc": 0.4173333333333333,
+        "worst_acc": 0.16666666666666666,
+        "fairness_gap": 0.4,
+        "mean_macro_f1": 0.26802093048218667,
+        "worst_macro_f1": 0.09578544061302681
+      }
+    },
+    {
+      "round": 4,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.56,
+          "macro_f1": 0.3598795873664631,
+          "val_loss": 1.0162391443001597,
+          "train_loss": 0.9059317755320716,
+          "agg_weight": 0.3487862621008103,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.58,
+          "macro_f1": 0.44391287926476136,
+          "val_loss": 0.9181458542221471,
+          "train_loss": 0.9312028180039118,
+          "agg_weight": 0.36851650890606374,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.4266666666666667,
+          "macro_f1": 0.25064288579045463,
+          "val_loss": 1.0760509403128373,
+          "train_loss": 1.0277292728424072,
+          "agg_weight": 0.11221885864342297,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.4666666666666667,
+          "macro_f1": 0.22382968713243942,
+          "val_loss": 1.0624233201930398,
+          "train_loss": 1.131640788167715,
+          "agg_weight": 0.1360584687141752,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.09523809523809523,
+          "val_loss": 1.2627153208381252,
+          "train_loss": 1.272728055715561,
+          "agg_weight": 0.0344199016355278,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.3487862621008103,
+        0.36851650890606374,
+        0.11221885864342297,
+        0.1360584687141752,
+        0.0344199016355278
+      ],
+      "summary": {
+        "mean_acc": 0.44000000000000006,
+        "worst_acc": 0.16666666666666666,
+        "fairness_gap": 0.41333333333333333,
+        "mean_macro_f1": 0.2747006269584428,
+        "worst_macro_f1": 0.09523809523809523
+      }
+    },
+    {
+      "round": 5,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.5333333333333333,
+          "macro_f1": 0.3210480182596093,
+          "val_loss": 1.0010626190587093,
+          "train_loss": 0.9522630893994891,
+          "agg_weight": 0.38425032191868197,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.5733333333333334,
+          "macro_f1": 0.43813131313131315,
+          "val_loss": 0.9411656997705761,
+          "train_loss": 0.8933018393932827,
+          "agg_weight": 0.33814019167680387,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.44,
+          "macro_f1": 0.2337438230449447,
+          "val_loss": 1.0825977890115035,
+          "train_loss": 1.0320232659578323,
+          "agg_weight": 0.11282863211665468,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.4666666666666667,
+          "macro_f1": 0.2240810697367632,
+          "val_loss": 1.0756265270082574,
+          "train_loss": 1.12347961217165,
+          "agg_weight": 0.13371210874512762,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.16666666666666666,
+          "macro_f1": 0.09523809523809523,
+          "val_loss": 1.2975746016753347,
+          "train_loss": 1.210951328277588,
+          "agg_weight": 0.0310687455427319,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.38425032191868197,
+        0.33814019167680387,
+        0.11282863211665468,
+        0.13371210874512762,
+        0.0310687455427319
+      ],
+      "summary": {
+        "mean_acc": 0.43599999999999994,
+        "worst_acc": 0.16666666666666666,
+        "fairness_gap": 0.40666666666666673,
+        "mean_macro_f1": 0.26244846388214516,
+        "worst_macro_f1": 0.09523809523809523
+      }
+    },
+    {
+      "round": 6,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.49333333333333335,
+          "macro_f1": 0.3131277874733372,
+          "val_loss": 1.0119987381132025,
+          "train_loss": 0.888988534136424,
+          "agg_weight": 0.3661507156376553,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.5666666666666667,
+          "macro_f1": 0.434298985454101,
+          "val_loss": 0.8954480792346754,
+          "train_loss": 0.8507279800990272,
+          "agg_weight": 0.33531192712465907,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.43333333333333335,
+          "macro_f1": 0.2851086380498145,
+          "val_loss": 1.092556445222152,
+          "train_loss": 1.0191692970693111,
+          "agg_weight": 0.12030958825048621,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.47333333333333333,
+          "macro_f1": 0.24721634954193095,
+          "val_loss": 1.0830655474411814,
+          "train_loss": 1.1058843061327934,
+          "agg_weight": 0.14165338810984532,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.18,
+          "macro_f1": 0.1159468438538206,
+          "val_loss": 1.3346988778365285,
+          "train_loss": 1.2565208673477173,
+          "agg_weight": 0.0365743808773542,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.3661507156376553,
+        0.33531192712465907,
+        0.12030958825048621,
+        0.14165338810984532,
+        0.0365743808773542
+      ],
+      "summary": {
+        "mean_acc": 0.4293333333333334,
+        "worst_acc": 0.18,
+        "fairness_gap": 0.38666666666666666,
+        "mean_macro_f1": 0.27913972087460087,
+        "worst_macro_f1": 0.1159468438538206
+      }
+    },
+    {
+      "round": 7,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.4666666666666667,
+          "macro_f1": 0.31740911418330775,
+          "val_loss": 1.0232303173918473,
+          "train_loss": 0.861335643700191,
+          "agg_weight": 0.3527934291895969,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.5533333333333333,
+          "macro_f1": 0.42956521739130443,
+          "val_loss": 0.8957484364509583,
+          "train_loss": 0.831510782714874,
+          "agg_weight": 0.32878456373251186,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.44666666666666666,
+          "macro_f1": 0.30370370370370364,
+          "val_loss": 1.1022373124172813,
+          "train_loss": 1.0425319485366344,
+          "agg_weight": 0.12920948727402992,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.46,
+          "macro_f1": 0.24228705566733733,
+          "val_loss": 1.106897510980305,
+          "train_loss": 1.131562750786543,
+          "agg_weight": 0.15222042946505185,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.18,
+          "macro_f1": 0.1159468438538206,
+          "val_loss": 1.3661159465187473,
+          "train_loss": 1.2473306953907013,
+          "agg_weight": 0.03699209033880958,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.3527934291895969,
+        0.32878456373251186,
+        0.12920948727402992,
+        0.15222042946505185,
+        0.03699209033880958
+      ],
+      "summary": {
+        "mean_acc": 0.4213333333333334,
+        "worst_acc": 0.18,
+        "fairness_gap": 0.37333333333333335,
+        "mean_macro_f1": 0.28178238695989477,
+        "worst_macro_f1": 0.1159468438538206
+      }
+    },
+    {
+      "round": 8,
+      "per_node": [
+        {
+          "node": "Swahili",
+          "resource": "high",
+          "val_acc": 0.46,
+          "macro_f1": 0.33174603174603173,
+          "val_loss": 1.0125386683564437,
+          "train_loss": 0.8264623553979964,
+          "agg_weight": 0.3517207268551877,
+          "is_synthetic": false
+        },
+        {
+          "node": "Hausa",
+          "resource": "high",
+          "val_acc": 0.56,
+          "macro_f1": 0.4470707498638262,
+          "val_loss": 0.8841188942131243,
+          "train_loss": 0.7988109224372439,
+          "agg_weight": 0.3285789955923293,
+          "is_synthetic": false
+        },
+        {
+          "node": "Yoruba",
+          "resource": "medium",
+          "val_acc": 0.4066666666666667,
+          "macro_f1": 0.2854042322300597,
+          "val_loss": 1.096507386157387,
+          "train_loss": 0.9960647448897362,
+          "agg_weight": 0.12772236596418665,
+          "is_synthetic": false
+        },
+        {
+          "node": "Igbo",
+          "resource": "medium",
+          "val_acc": 0.46,
+          "macro_f1": 0.2616253802694481,
+          "val_loss": 1.1189936493572437,
+          "train_loss": 1.1045642085373402,
+          "agg_weight": 0.15706295009846308,
+          "is_synthetic": false
+        },
+        {
+          "node": "XiTsonga",
+          "resource": "low",
+          "val_acc": 0.18666666666666668,
+          "macro_f1": 0.14511316872427985,
+          "val_loss": 1.3786740930456864,
+          "train_loss": 1.1645144373178482,
+          "agg_weight": 0.03491496148983332,
+          "is_synthetic": false
+        }
+      ],
+      "aggregation_weights": [
+        0.3517207268551877,
+        0.3285789955923293,
+        0.12772236596418665,
+        0.15706295009846308,
+        0.03491496148983332
+      ],
+      "summary": {
+        "mean_acc": 0.41466666666666663,
+        "worst_acc": 0.18666666666666668,
+        "fairness_gap": 0.3733333333333334,
+        "mean_macro_f1": 0.2941919125667291,
+        "worst_macro_f1": 0.14511316872427985
+      }
+    }
+  ]
+}
